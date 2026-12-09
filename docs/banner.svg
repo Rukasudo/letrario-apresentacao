@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Letrário: Fonética, Latim, Leituras">
+<defs><radialGradient id="g" cx="50%" cy="48%" r="70%"><stop offset="0" stop-color="#2A1F12"/><stop offset="0.55" stop-color="#17110B"/><stop offset="1" stop-color="#0F0C09"/></radialGradient></defs>
+<rect width="1280" height="400" fill="#0F0C09"/><rect width="1280" height="400" fill="url(#g)"/>
+<rect x="14" y="14" width="1252" height="372" fill="none" stroke="#C9A45C" stroke-width="2"/>
+<rect x="24" y="24" width="1232" height="352" fill="none" stroke="#C9A45C" stroke-width="0.8" opacity="0.7"/>
+<g fill="#C9A45C"><path d="M24 24h14v2H26v12h-2zM1256 24h-14v2h12v12h2zM24 376h14v-2H26v-12h-2zM1256 376h-14v-2h12v-12h2z"/></g>
+<g transform="translate(76 64) scale(2.2)"><g fill="#C9A45C"><path fill-rule="evenodd" d="M58 23C48 15 29 14 11 19V40C29 35 48 36 58 43Z M17 25.5C29 22.5 44 23 53 28.5V30.6C44 25.1 29 24.6 17 27.6Z M17 31.5C29 28.5 44 29 53 34.5V36.6C44 31.1 29 30.6 17 33.6Z"/><path fill-rule="evenodd" d="M62 23C72 15 91 14 109 19V40C91 35 72 36 62 43Z M103 25.5C91 22.5 76 23 67 28.5V30.6C76 25.1 91 24.6 103 27.6Z M103 31.5C91 28.5 76 29 67 34.5V36.6C76 31.1 91 30.6 103 33.6Z"/><path d="M8 43C29 38 49 39 60 47C71 39 91 38 112 43V48C91 43 71 44 60 52C49 44 29 43 8 48Z"/><rect x="14" y="55" width="92" height="5"/><rect x="21.5" y="60" width="17" height="2.5"/><path d="M23 62.5h14l-1.5 2.5h-11z"/><path fill-rule="evenodd" d="M24.5 65h11l0.6 28h-12.2z M27.4 68h1v22h-1z M31.6 68h1v22h-1z"/><rect x="51.5" y="60" width="17" height="2.5"/><path d="M53 62.5h14l-1.5 2.5h-11z"/><path fill-rule="evenodd" d="M54.5 65h11l0.6 28h-12.2z M57.4 68h1v22h-1z M61.6 68h1v22h-1z"/><rect x="81.5" y="60" width="17" height="2.5"/><path d="M83 62.5h14l-1.5 2.5h-11z"/><path fill-rule="evenodd" d="M84.5 65h11l0.6 28h-12.2z M87.4 68h1v22h-1z M91.6 68h1v22h-1z"/><rect x="9" y="95" width="102" height="5"/><rect x="4" y="102" width="112" height="6"/></g></g>
+<g font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif">
+<text x="392" y="215" font-size="124" font-weight="600" fill="#EFE4C9">Letrário</text>
+<path d="M396 244h300" stroke="#C9A45C" stroke-width="1.5"/><path d="M706 244l6-5 6 5-6 5z" fill="#C9A45C"/>
+<text x="396" y="292" font-size="36" letter-spacing="3" fill="#C9A45C">Fonética · Latim · Leituras</text>
+</g>
+<g transform="translate(1100 190)">
+<path d="M-62 -78l16 30h-34zM62 -78l-16 30h34z" fill="#5E3F27"/>
+<ellipse cx="0" cy="30" rx="54" ry="64" fill="#8B5E3C"/>
+<ellipse cx="0" cy="40" rx="34" ry="46" fill="#D5C294"/>
+<path d="M-18 14q8 8 16 0M2 14q8 8 16 0M-8 34q8 8 16 0M-22 34q8 8 16 0M10 34q8 8 16 0M-14 54q8 8 16 0M0 54q8 8 16 0" fill="none" stroke="#8A6A2E" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="0" cy="-40" rx="60" ry="46" fill="#8B5E3C"/>
+<circle cx="-28" cy="-42" r="23" fill="#EBDDBB" stroke="#C9A45C" stroke-width="5"/><circle cx="28" cy="-42" r="23" fill="#EBDDBB" stroke="#C9A45C" stroke-width="5"/>
+<path d="M-5 -42h10" stroke="#C9A45C" stroke-width="5"/>
+<circle cx="-28" cy="-40" r="9" fill="#2A180C"/><circle cx="28" cy="-40" r="9" fill="#2A180C"/>
+<path d="M-8 -22h16l-8 18z" fill="#E3C46F"/>
+<path d="M-54 -2q-20 40 0 74q10-34 8-62zM54 -2q20 40 0 74q-10-34-8-62z" fill="#5E3F27"/>
+<rect x="-78" y="88" width="156" height="22" fill="#6B2430"/><rect x="-78" y="88" width="156" height="4" fill="#C9A45C"/>
+<rect x="-66" y="110" width="132" height="20" fill="#2F4A3A"/><rect x="-66" y="110" width="132" height="4" fill="#C9A45C"/>
+</g>
+</svg>
